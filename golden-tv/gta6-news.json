@@ -1,8 +1,16 @@
 {
   "source": "Golden Gaming 420",
   "titre": "Actus GTA VI officielles",
-  "maj": "2026-12-02T10:49:47+01:00",
+  "maj": "2026-12-08T10:53:55+01:00",
   "items": [
+    {
+      "date": "2026-12-03",
+      "titre": "Nouveautés GTA VI au Rockstar Store",
+      "resume": "La boutique officielle de Rockstar enrichit sa collection GTA VI : vêtements, accessoires et objets de collection inspirés de Vice City et de Leonida rejoignent le catalogue.",
+      "tag": "Annonce",
+      "source": "Rockstar Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockst"
+    },
     {
       "date": "2026-11-30",
       "titre": "Mise à jour 930.087.001 : plus de 100 correctifs",
