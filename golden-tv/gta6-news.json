@@ -1,8 +1,16 @@
 {
   "source": "Golden Gaming 420",
   "titre": "Actus GTA VI officielles",
-  "maj": "2026-12-08T10:53:55+01:00",
+  "maj": "2026-12-12T10:58:00+01:00",
   "items": [
+    {
+      "date": "2026-12-11",
+      "titre": "La bande originale de Justice est sortie",
+      "resume": "La partition composée par le duo français Justice pour GTA VI est désormais disponible : 51 morceaux à écouter ou télécharger sur les grandes plateformes musicales.",
+      "tag": "Musique",
+      "source": "Rockstar Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
+    },
     {
       "date": "2026-12-03",
       "titre": "Nouveautés GTA VI au Rockstar Store",
